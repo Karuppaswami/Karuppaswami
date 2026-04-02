@@ -1,0 +1,98 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "certifications": "Certifications",
+    "experience": "Experience",
+    "achievements": "Achievements",
+    "volunteer": "Volunteer",
+    "education": "Education",
+    "projects": "Projects",
+    "hobbies": "Hobbies",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "cta_contact": "Get in Touch",
+    "cta_projects": "View Projects",
+    "scroll_down": "Scroll Down"
+  },
+  "about": {
+    "title": "About Me",
+    "bullets": [
+      "Application Manager and IT Analyst with over 4.5 years of experience in IT operations within banking environments, specialising in capital markets and market data applications including hands-on management of iQbonds, Bloomberg, Front Arena, Murex, Deutsche Bank T7, Tradeweb, JP Morgan, Eurex, Refinitiv, Bloomberg TOMS, and XTP.",
+      "Full ITIL process chain experience across more than 17 critical banking applications and implemented 80 change requests and 13 major releases delivered with high success rate, 99.9% system availability maintained through on-call support and structured RCA.",
+      "Improved operational efficiency through automation using PowerShell, SQL and Bash by reducing manual effort by 80% and saving over €15,000 per year.",
+      "Azure-certified (AZ-104) with hands-on experience in cloud infrastructure, Terraform, Kubernetes, CI/CD pipelines (Azure DevOps, Jenkins, Git) and monitoring with Grafana, Prometheus and Azure Monitor."
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "categories": {
+      "programming": "Programming & Scripting",
+      "frontend": "Frontend & Backend Development",
+      "applicationLifecycle": "Application Lifecycle Management",
+      "databases": "Databases",
+      "networking": "Networking & OS",
+      "devops": "DevOps & Automation",
+      "containers": "Container & Orchestration",
+      "cloud": "Cloud & Infrastructure",
+      "monitoring": "Monitoring & Tools",
+      "softSkills": "Soft Skills",
+      "governance": "Governance & Compliance",
+      "languages": "Spoken Languages"
+    },
+    "levels": {
+      "expert": "Expert",
+      "advanced": "Advanced",
+      "intermediate": "Intermediate",
+      "beginner": "Beginner"
+    }
+  },
+  "certifications": {
+    "title": "Certifications & Badges",
+    "verify": "Verify",
+    "placeholder": "Certifications will appear here once added.",
+    "add_hint": "Add your badge details to src/data/portfolioData.js"
+  },
+  "experience": {
+    "title": "Work Experience",
+    "present": "Present",
+    "responsibilities": "Key Responsibilities"
+  },
+  "achievements": {
+    "title": "Achievements & Awards"
+  },
+  "volunteer": {
+    "title": "Volunteer Activity"
+  },
+  "education": {
+    "title": "Education & Qualifications",
+    "courses": "Relevant Courses / Thesis"
+  },
+  "projects": {
+    "title": "Projects",
+    "view_github": "GitHub",
+    "view_demo": "Live Demo",
+    "technologies": "Technologies"
+  },
+  "hobbies": {
+    "title": "Hobbies & Interests"
+  },
+  "contact": {
+    "title": "Contact & Social Links",
+    "email_label": "Email",
+    "linkedin_label": "LinkedIn",
+    "github_label": "GitHub",
+    "xing_label": "XING"
+  },
+  "footer": {
+    "built_with": "Built with React & Tailwind CSS",
+    "rights": "All rights reserved."
+  },
+  "theme": {
+    "dark": "Dark mode",
+    "light": "Light mode"
+  }
+}

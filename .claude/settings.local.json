@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /tmp)",
+      "Bash(cp \"D:/Swami/Antigravity/Personal_Website_Brief.docx\" brief.zip)",
+      "Bash(unzip -o brief.zip -d brief_unpacked/)",
+      "Bash(npm run:*)",
+      "Bash(curl -s \"https://api.github.com/users/Karuppaswami/repos?per_page=100&sort=updated\")",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
